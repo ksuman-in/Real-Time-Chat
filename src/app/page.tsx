@@ -1,7 +1,7 @@
 "use client";
 import { useUsername } from "@/hooks/useUsername";
 import { useMutation } from "@tanstack/react-query";
-import { client } from "./lib/client";
+import { client } from "../lib/client";
 import { useRouter } from "next/navigation";
 
 export default function Home() {

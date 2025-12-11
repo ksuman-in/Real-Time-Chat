@@ -1,4 +1,4 @@
-import { redis } from "@/app/lib/radis";
+import { redis } from "../../../lib/radis";
 import { Elysia } from "elysia";
 import { nanoid } from "nanoid";
 
@@ -22,4 +22,4 @@ const app = new Elysia({ prefix: "/api" }).use(rooms);
 export const GET = app.fetch;
 export const POST = app.fetch;
 
-export type app = typeof app;
+export type App = typeof app;
